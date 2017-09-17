@@ -1,5 +1,5 @@
 Welcome to the PySpice wiki!
 
-Table of Contents
+# Table of Contents
 
 * [[Simulator Issues]]
