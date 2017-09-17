@@ -1,3 +1,5 @@
 Welcome to the PySpice wiki!
 
-[[Simulator Issues]]
+Table of Contents
+
+* [[Simulator Issues]]
