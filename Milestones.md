@@ -1,0 +1,1 @@
+* [Next release](https://github.com/FabriceSalvaire/PySpice/issues?q=is%3Aopen+is%3Aissue+milestone%3AV1.2)
